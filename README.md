@@ -1,6 +1,6 @@
 # Andrew Murrell
 
-2nd-year Computer Engineering student at the University of Michigan.
+Computer Engineering student at the University of Michigan.
 
 ## Contact
 
